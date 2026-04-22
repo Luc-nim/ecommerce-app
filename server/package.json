@@ -1,0 +1,15 @@
+{
+  "name": "ecommerce-server",
+  "version": "1.0.0",
+  "description": "Backend for ecommerce app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "ecommerce-app": "file:..",
+    "express": "^4.18.2"
+  }
+}

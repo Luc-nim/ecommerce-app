@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "MacBook Pro M2",
+    "price": 7500,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&q=80&w=1000",
+    "description": "Potente laptop Apple con chip M2 y pantalla Liquid Retina."
+  },
+  {
+    "id": 3,
+    "name": "Teclado Keychron Q1",
+    "price": 850,
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&q=80&w=1000",
+    "description": "Teclado mecánico premium personalizable con cuerpo de aluminio."
+  },
+  {
+    "id": 4,
+    "name": "Monitor Dell UltraSharp 27\"",
+    "price": 2200,
+    "image": "https://images.unsplash.com/photo-1547119957-637f8679db1e?auto=format&fit=crop&q=80&w=1000",
+    "description": "Monitor 4K con precisión de color increíble para diseñadores."
+  }
+]
